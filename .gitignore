@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.blend1
+/output/
+/uji_blender.png
+*.mp4
+*.wav
+.env
